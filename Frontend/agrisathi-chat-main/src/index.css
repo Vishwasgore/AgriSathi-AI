@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lexend:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 150 20% 15%;
+
+    --card: 40 25% 95%;
+    --card-foreground: 150 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 20% 15%;
+
+    --primary: 142 45% 32%;
+    --primary-foreground: 40 33% 97%;
+
+    --secondary: 38 55% 85%;
+    --secondary-foreground: 150 20% 15%;
+
+    --muted: 40 20% 92%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 42 85% 55%;
+    --accent-foreground: 150 20% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 142 45% 32%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 40 25% 95%;
+    --sidebar-foreground: 150 20% 15%;
+    --sidebar-primary: 142 45% 32%;
+    --sidebar-primary-foreground: 40 33% 97%;
+    --sidebar-accent: 40 30% 90%;
+    --sidebar-accent-foreground: 150 20% 15%;
+    --sidebar-border: 40 20% 88%;
+    --sidebar-ring: 142 45% 32%;
+
+    /* Custom AgriSathi tokens */
+    --agent-weather: 200 70% 50%;
+    --agent-soil: 30 60% 45%;
+    --agent-market: 142 50% 40%;
+    --agent-sensor: 270 50% 55%;
+    --user-bubble: 142 45% 32%;
+    --ai-bubble: 40 25% 95%;
+    --sensor-card: 40 30% 93%;
+  }
+
+  .dark {
+    --background: 150 15% 8%;
+    --foreground: 40 20% 92%;
+    --card: 150 15% 12%;
+    --card-foreground: 40 20% 92%;
+    --popover: 150 15% 12%;
+    --popover-foreground: 40 20% 92%;
+    --primary: 142 50% 45%;
+    --primary-foreground: 150 15% 8%;
+    --secondary: 38 30% 25%;
+    --secondary-foreground: 40 20% 92%;
+    --muted: 150 10% 18%;
+    --muted-foreground: 40 15% 60%;
+    --accent: 42 75% 50%;
+    --accent-foreground: 150 15% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 10% 20%;
+    --input: 150 10% 20%;
+    --ring: 142 50% 45%;
+    --sidebar-background: 150 15% 10%;
+    --sidebar-foreground: 40 20% 92%;
+    --sidebar-primary: 142 50% 45%;
+    --sidebar-primary-foreground: 150 15% 8%;
+    --sidebar-accent: 150 10% 15%;
+    --sidebar-accent-foreground: 40 20% 92%;
+    --sidebar-border: 150 10% 20%;
+    --sidebar-ring: 142 50% 45%;
+    --agent-weather: 200 65% 55%;
+    --agent-soil: 30 55% 50%;
+    --agent-market: 142 45% 50%;
+    --agent-sensor: 270 45% 60%;
+    --user-bubble: 142 45% 35%;
+    --ai-bubble: 150 15% 14%;
+    --sensor-card: 150 10% 16%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: linear-gradient(
+      160deg,
+      hsl(142 45% 32% / 0.08) 0%,
+      hsl(40 33% 97%) 40%,
+      hsl(42 85% 55% / 0.06) 100%
+    );
+  }
+
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(142 50% 35%), hsl(142 40% 28%));
+  }
+
+  .shadow-soft {
+    box-shadow: 0 2px 16px -4px hsl(150 20% 15% / 0.08),
+                0 1px 4px -1px hsl(150 20% 15% / 0.04);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 32px -8px hsl(150 20% 15% / 0.12),
+                0 2px 8px -2px hsl(150 20% 15% / 0.06);
+  }
+}
